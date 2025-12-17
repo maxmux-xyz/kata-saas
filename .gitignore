@@ -1,0 +1,14 @@
+# Interview solutions - don't commit to candidate-facing repo
+.interview/
+
+# Reference implementations
+API_ENDPOINTS.md
+API_KATA.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env

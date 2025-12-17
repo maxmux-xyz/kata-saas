@@ -1,0 +1,8 @@
+[project]
+name = "kata-saas"
+version = "0.1.0"
+description = "VendorIQ - Vendor Risk Management Platform Data Model Kata"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0",
+]
